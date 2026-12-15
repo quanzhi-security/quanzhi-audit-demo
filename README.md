@@ -73,6 +73,8 @@
 >
 > **macOS 首次安装需授权「屏幕录制」权限**，否则实时屏幕与截图会返回黑图。授权路径：系统设置 → 隐私与安全性 → 屏幕录制 → 勾选「泉智终端助手」。
 
+macOS 客户端界面与 Windows 版布局一致，同样是左侧分组导航 + 右侧工作区，见[界面预览](#界面预览)中的「客户端 · macOS 版」。
+
 ### 资源占用说明
 
 **实时屏幕为按需低频抓帧，不做常驻录屏、不做视频编码**，因此不会给办公电脑带来持续负载：
@@ -104,7 +106,7 @@
 | **服务器设置**<br>![服务器设置](backend_settings.png) | **告警规则**<br>![告警规则](backend_alerts.png) |
 | **管控策略**<br>![管控策略](backend_policy.png) | **应用识别规则**<br>![应用识别规则](backend_apps.png) |
 | **IT 知识库**<br>![IT 知识库](backend_kb.png) | **客户端 · 安全工具**<br>![客户端安全工具](client_tools.png) |
-| **客户端 · 软件工作台**<br>![客户端软件工作台](client_software.png) | |
+| **客户端 · 软件工作台**<br>![客户端软件工作台](client_software.png) | **客户端 · macOS 版**<br>![macOS 客户端](client_macos.png) |
 
 ---
 
@@ -162,7 +164,7 @@
 ├── 一键清除Token.bat                 # 客户端重装辅助工具
 ├── 客户端安装包说明.txt              # 客户端发放说明
 ├── README.md                         # 本说明
-├── 演示图片/                         # 界面截图（19 张）
+├── 演示图片/                         # 界面截图（20 张）
 │   ├── login_activation.png
 │   ├── backend_overview.png
 │   ├── backend_clients.png
@@ -181,7 +183,8 @@
 │   ├── backend_apps.png
 │   ├── backend_kb.png
 │   ├── client_tools.png
-│   └── client_software.png
+│   ├── client_software.png
+│   └── client_macos.png
 └── resources/
     ├── backend/                      # 服务端运行时与程序
     └── client/                       # 客户端安装包副本
