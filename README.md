@@ -65,31 +65,31 @@
 
 **登录与授权激活**
 
-![登录激活](演示图片/login_activation.png)
+![登录激活](login_activation.png)
 
 **功能导航**
 
-![功能导航](演示图片/backend_nav.png)
+![功能导航](backend_nav.png)
 
 **终端列表**
 
-![终端列表](演示图片/backend_clients.png)
+![终端列表](backend_clients.png)
 
 **实时屏幕**
 
-![实时屏幕](演示图片/backend_live.png)
+![实时屏幕](backend_live.png)
 
 **截图审计**
 
-![截图审计](演示图片/screenshots_real.png)
+![截图审计](screenshots_real.png)
 
 **工单管理**
 
-![工单管理](演示图片/backend_tickets.png)
+![工单管理](backend_tickets.png)
 
 **软件分发**
 
-![软件分发](演示图片/backend_software.png)
+![软件分发](backend_software.png)
 
 ---
 
